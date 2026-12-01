@@ -260,11 +260,20 @@ body {
 
 .governing-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(6, 1fr);
   gap: 2rem;
   max-width: 1160px;
   margin: 0 auto;
 }
+
+/* Row 1: 3 cards evenly spaced across 6 columns (each spans 2 columns) */
+.member-card:nth-child(1) { grid-column: 1 / 3; grid-row: 1; }
+.member-card:nth-child(2) { grid-column: 3 / 5; grid-row: 1; }
+.member-card:nth-child(3) { grid-column: 5 / 7; grid-row: 1; }
+
+/* Row 2: 2 cards centered (each spans 2 columns, starting at col 2 and col 4) */
+.member-card:nth-child(4) { grid-column: 2 / 4; grid-row: 2; }
+.member-card:nth-child(5) { grid-column: 4 / 6; grid-row: 2; }
 
 .member-card {
   background: var(--white);
@@ -463,6 +472,77 @@ body {
 .styled-member-list li:hover::before {
   background: linear-gradient(135deg, var(--gold), var(--gold-light));
   transform: translateY(-50%) scale(1.1);
+}
+
+/* ===== Color Themes for Member List Sections ===== */
+
+/* Academic Co-ordinators - Blue/Teal Theme */
+.member-list-container.academic-coordinators {
+  background: linear-gradient(135deg, #e8f4fd 0%, #d1e9f7 100%);
+}
+.member-list-container.academic-coordinators::before {
+  background: linear-gradient(90deg, transparent, #2a9d8f, transparent);
+}
+.member-list-container.academic-coordinators .member-list-title::after {
+  background: #2a9d8f;
+}
+.member-list-container.academic-coordinators .styled-member-list li {
+  border-left-color: #2a9d8f;
+}
+.member-list-container.academic-coordinators .styled-member-list li::before {
+  background: linear-gradient(135deg, #1a5c56, #2a9d8f);
+}
+.member-list-container.academic-coordinators .styled-member-list li:hover::before {
+  background: linear-gradient(135deg, #2a9d8f, #4ecdc4);
+}
+.member-list-container.academic-coordinators .member-position {
+  color: #2a9d8f !important;
+}
+
+/* School P.T.A. Members - Green Theme */
+.member-list-container.pta-members {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+}
+.member-list-container.pta-members::before {
+  background: linear-gradient(90deg, transparent, #388e3c, transparent);
+}
+.member-list-container.pta-members .member-list-title::after {
+  background: #388e3c;
+}
+.member-list-container.pta-members .styled-member-list li {
+  border-left-color: #388e3c;
+}
+.member-list-container.pta-members .styled-member-list li::before {
+  background: linear-gradient(135deg, #1b5e20, #388e3c);
+}
+.member-list-container.pta-members .styled-member-list li:hover::before {
+  background: linear-gradient(135deg, #388e3c, #66bb6a);
+}
+.member-list-container.pta-members .member-position {
+  color: #388e3c !important;
+}
+
+/* Teacher Representatives - Purple/Deep Blue Theme */
+.member-list-container.teacher-representatives {
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+}
+.member-list-container.teacher-representatives::before {
+  background: linear-gradient(90deg, transparent, #7b1fa2, transparent);
+}
+.member-list-container.teacher-representatives .member-list-title::after {
+  background: #7b1fa2;
+}
+.member-list-container.teacher-representatives .styled-member-list li {
+  border-left-color: #7b1fa2;
+}
+.member-list-container.teacher-representatives .styled-member-list li::before {
+  background: linear-gradient(135deg, #4a148c, #7b1fa2);
+}
+.member-list-container.teacher-representatives .styled-member-list li:hover::before {
+  background: linear-gradient(135deg, #7b1fa2, #ba68c8);
+}
+.member-list-container.teacher-representatives .member-position {
+  color: #7b1fa2 !important;
 }
 
 .member-name {
@@ -1029,6 +1109,43 @@ footer::before {
   margin-top: 2rem;
 }
 
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.social-icons a {
+  color: rgba(255,255,255,0.6);
+  font-size: 1.4rem;
+  transition: all 0.25s var(--ease);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.social-icons a:hover {
+  color: var(--gold-light);
+  transform: translateY(-3px);
+  background: rgba(184,145,74,0.2);
+  border-color: var(--gold);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.03em;
+}
 
 /* ════════════════════════════════════════
    ANIMATIONS
@@ -1052,9 +1169,15 @@ footer::before {
 ════════════════════════════════════════ */
 @media (max-width: 1024px) {
   .governing-grid {
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(6, 1fr);
     gap: 1.5rem;
   }
+
+  .member-card:nth-child(1) { grid-column: 1 / 3; grid-row: 1; }
+  .member-card:nth-child(2) { grid-column: 3 / 5; grid-row: 1; }
+  .member-card:nth-child(3) { grid-column: 5 / 7; grid-row: 1; }
+  .member-card:nth-child(4) { grid-column: 2 / 4; grid-row: 2; }
+  .member-card:nth-child(5) { grid-column: 4 / 6; grid-row: 2; }
 
   .member-img-container {
     height: 220px;
@@ -1080,9 +1203,15 @@ footer::before {
   }
 
   .governing-grid {
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 1rem;
   }
+
+  .member-card:nth-child(1) { grid-column: 1 / 3; grid-row: 1; }
+  .member-card:nth-child(2) { grid-column: 3 / 5; grid-row: 1; }
+  .member-card:nth-child(3) { grid-column: 1 / 3; grid-row: 2; }
+  .member-card:nth-child(4) { grid-column: 2 / 4; grid-row: 3; }
+  .member-card:nth-child(5) { grid-column: 2 / 4; grid-row: 4; }
 
   .member-img-container {
     height: 180px;
@@ -1135,7 +1264,15 @@ footer::before {
     max-width: 100%;
   }
 
+  .footer-section {
+    min-width: 100%;
+    text-align: center;
+  }
 
+  .footer-section h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
 }
 
 @media (max-width: 480px) {
@@ -1153,8 +1290,17 @@ footer::before {
   }
 
   .governing-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 0.8rem;
+  }
+
+  .member-card:nth-child(1),
+  .member-card:nth-child(2),
+  .member-card:nth-child(3),
+  .member-card:nth-child(4),
+  .member-card:nth-child(5) {
+    grid-column: 1;
+    grid-row: auto;
   }
 
   .member-img-container {
@@ -1241,7 +1387,8 @@ footer::before {
 .member-card:focus-within,
 .feature-item:focus-within,
 .facility-card:focus-within,
-.tech-button:focus-visible {
+.tech-button:focus-visible,
+.social-icons a:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 3px;
 }
