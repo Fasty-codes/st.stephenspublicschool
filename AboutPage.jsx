@@ -11,6 +11,11 @@ import Footer from '../components/Footer/Footer';
 // import secretaryImg from '../assets/images/secretary.png';
 // import principalImg from '../assets/images/principal.png';
 // import vicePrincipalImg from '../assets/images/vice principal.png';
+import managerImg from '../assets/images/manager1.jpeg';
+import asstImg from '../assets/images/asstmanager1.jpeg';
+import secretaryImg from '../assets/images/secretary1.jpeg';
+import principalImg from '../assets/images/principal1.jpeg';
+import vicePrincipalImg from '../assets/images/viceprincipal1.jpeg';
 import bulbImg from '../assets/images/light-bulb.png';
 import adImg from '../assets/images/slide43.png';
 import { firstCarouselImages, secondCarouselImages } from '../facilityImages';
@@ -44,7 +49,7 @@ const AboutPage = () => {
                 <div class="governing-grid">
                     <div class="member-card">
                         <div class="member-img-container">
-                            {/* <img src={managerImg} alt="School Manager" class="member-img" /> */}
+                            <img src={managerImg} alt="School Manager" class="member-img" />
                         </div>
                         <div class="member-info">
                             <h3>Rev Fr. Vimal Mammen Cherian</h3>
@@ -54,7 +59,7 @@ const AboutPage = () => {
 
                     <div class="member-card">
                         <div class="member-img-container">
-                            {/* <img src={asstImg} alt="Assistant Manager" class="member-img" /> */}
+                            <img src={asstImg} alt="Assistant Manager" class="member-img" />
                         </div>
                         <div class="member-info">
                             <h3>Rev. Fr Jitin Joseph Mathew</h3>
@@ -64,7 +69,7 @@ const AboutPage = () => {
 
                     <div class="member-card">
                         <div class="member-img-container">
-                            {/* <img src={secretaryImg} alt="School Secretary" class="member-img" /> */}
+                            <img src={secretaryImg} alt="School Secretary" class="member-img" />
                         </div>
                         <div class="member-info">
                             <h3>Sri. T Jose</h3>
@@ -74,7 +79,7 @@ const AboutPage = () => {
 
                     <div class="member-card">
                         <div class="member-img-container">
-                            {/* <img src={principalImg} alt="Principal" class="member-img" /> */}
+                            <img src={principalImg} alt="Principal " class="member-img" />
                         </div>
                         <div class="member-info">
                             <h3>George Varghese</h3>
@@ -84,7 +89,7 @@ const AboutPage = () => {
 
                     <div class="member-card">
                         <div class="member-img-container">
-                            {/* <img src={vicePrincipalImg} alt="Vice Principal" class="member-img" /> */}
+                            <img src={vicePrincipalImg} alt="Vice Principal" class="member-img" />
                         </div>
                         <div class="member-info">
                             <h3>Viji Vijayan</h3>
@@ -119,6 +124,60 @@ const AboutPage = () => {
                             </li>
                             <li>
                                 <span class="member-name">Sri. Shiju P. Mathew</span>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                {/* <!-- Academic Co-ordinators --> */}
+                <div class="member-list-container academic-coordinators">
+                    <h3 class="member-list-title">Academic Co-ordinators</h3>
+                    <div class="member-list">
+                        <ol class="styled-member-list">
+                            <li>
+                                <span class="member-name">Prof. Dr. K.C. Raju</span>
+                            </li>
+                            <li>
+                                <span class="member-name">Dr. Vinod Raj</span>
+                            </li>
+                            <li>
+                                <span class="member-name">Sri. Shiju P. Mathew</span>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                {/* <!-- School P.T.A. Members --> */}
+                <div class="member-list-container pta-members">
+                    <h3 class="member-list-title">School P.T.A. Members</h3>
+                    <div class="member-list">
+                        <ol class="styled-member-list">
+                            <li>
+                                <span class="member-name">Lijo Rajan</span>
+                                <span class="member-position">(P.T.A President)</span>
+                            </li>
+                            <li>
+                                <span class="member-name">Bincy K. Varghese</span>
+                                <span class="member-position">(Vice President)</span>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                {/* <!-- Teacher Representatives --> */}
+                <div class="member-list-container teacher-representatives">
+                    <h3 class="member-list-title">Teacher Representatives</h3>
+                    <div class="member-list">
+                        <ol class="styled-member-list">
+                            <li>
+                                <span class="member-name">Ajitha Kumari P.R.</span>
+                                <span class="member-position">(P.T.A. Secretary)</span>
+                            </li>
+                            <li>
+                                <span class="member-name">Nandini Nandakumar</span>
+                            </li>
+                            <li>
+                                <span class="member-name">Soumya S. Mohan</span>
                             </li>
                         </ol>
                     </div>
