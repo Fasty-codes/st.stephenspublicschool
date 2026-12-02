@@ -252,7 +252,7 @@ const AboutPage = () => {
                 </div>
             </section>
 
-            <section id="steyp" className="tech-section">
+            {/* <section id="steyp" className="tech-section">
                 <div className="tech-header">
                     <h2>Creating Computer Engineers & Tech Scientists</h2>
                 </div>
@@ -265,7 +265,7 @@ const AboutPage = () => {
                         </svg>
                     </a>
                 </div>
-            </section>
+            </section> */}
 
             <br /><br /><br /><br /><br /><br />
 
