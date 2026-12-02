@@ -17,7 +17,7 @@ import secretaryImg from '../assets/images/secretary1.jpeg';
 import principalImg from '../assets/images/principal1.jpeg';
 import vicePrincipalImg from '../assets/images/viceprincipal1.jpeg';
 import bulbImg from '../assets/images/light-bulb.png';
-import adImg from '../assets/images/slide43.png';
+// import adImg from '../assets/images/slide43.png';
 import { firstCarouselImages, secondCarouselImages } from '../facilityImages';
 
 
