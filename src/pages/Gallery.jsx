@@ -1,57 +1,57 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
-// import React, { useState, useEffect, useCallback } from 'react';
+// import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import './Gallery.css';
-import { FaArrowRight, FaArrowLeft, FaPlay, FaTimes, FaExpand } from 'react-icons/fa';
-// import { FaArrowRight, FaArrowLeft, FaTimes, FaExpand } from 'react-icons/fa';
+// import { FaArrowRight, FaArrowLeft, FaPlay, FaTimes, FaExpand } from 'react-icons/fa';
+import { FaArrowRight, FaArrowLeft, FaTimes, FaExpand } from 'react-icons/fa';
 import Footer from '../components/Footer/Footer';
 import Header from '../components/Header/Header';
 
-import video3 from '../assets/videos/video1.mp4';
-import video4 from '../assets/videos/video2.mp4';
-import video5 from '../assets/videos/video3.mp4';
-import video6 from '../assets/videos/video4.mp4';
-import video7 from '../assets/videos/video5.mp4';
-import video8 from '../assets/videos/video6.mp4';
-import video9 from '../assets/videos/video7.mp4';
-import video10 from '../assets/videos/video8.mp4';
-import video11 from '../assets/videos/video9.mp4';
-import video12 from '../assets/videos/video10.mp4';
-import video13 from '../assets/videos/video11.mp4';
-import video14 from '../assets/videos/video12.mp4';
-import video15 from '../assets/videos/video14.mp4';
-import video16 from '../assets/videos/video15.mp4';
-import video17 from '../assets/videos/video16.mp4';
-import video18 from '../assets/videos/video17.mp4';
-import video19 from '../assets/videos/video18.mp4';
-import video20 from '../assets/videos/video19.mp4';
-import video21 from '../assets/videos/video20.mp4';
-import video22 from '../assets/videos/video21.mp4';
-import video23 from '../assets/videos/video22.mp4';
-import video24 from '../assets/videos/video23.mp4';
-import video25 from '../assets/videos/video24.mp4';
-import video26 from '../assets/videos/video25.mp4';
-import video27 from '../assets/videos/video26.mp4';
-import video28 from '../assets/videos/video27.mp4';
-import video29 from '../assets/videos/video28.mp4';
-import video30 from '../assets/videos/video29.mp4';
-import video31 from '../assets/videos/video30.mp4';
-import video32 from '../assets/videos/video31.mp4';
-import video33 from '../assets/videos/video32.mp4';
-import video34 from '../assets/videos/video33.mp4';
-import video35 from '../assets/videos/video34.mp4';
-import video36 from '../assets/videos/video35.mp4';
-import video37 from '../assets/videos/video36.mp4';
-import video38 from '../assets/videos/video37.mp4';
-import video39 from '../assets/videos/video38.mp4';
-import video40 from '../assets/videos/video39.mp4';
-import video41 from '../assets/videos/video40.mp4';
-import video42 from '../assets/videos/video41.mp4';
-import video43 from '../assets/videos/video42.mp4';
-import video44 from '../assets/videos/video43.mp4';
-import video45 from '../assets/videos/video44.mp4';
-import video46 from '../assets/videos/video45.mp4';
-import video47 from '../assets/videos/video46.mp4';
-import video48 from '../assets/videos/video48.mp4';
+// import video3 from '../assets/videos/video1.mp4';
+// import video4 from '../assets/videos/video2.mp4';
+// import video5 from '../assets/videos/video3.mp4';
+// import video6 from '../assets/videos/video4.mp4';
+// import video7 from '../assets/videos/video5.mp4';
+// import video8 from '../assets/videos/video6.mp4';
+// import video9 from '../assets/videos/video7.mp4';
+// import video10 from '../assets/videos/video8.mp4';
+// import video11 from '../assets/videos/video9.mp4';
+// import video12 from '../assets/videos/video10.mp4';
+// import video13 from '../assets/videos/video11.mp4';
+// import video14 from '../assets/videos/video12.mp4';
+// import video15 from '../assets/videos/video14.mp4';
+// import video16 from '../assets/videos/video15.mp4';
+// import video17 from '../assets/videos/video16.mp4';
+// import video18 from '../assets/videos/video17.mp4';
+// import video19 from '../assets/videos/video18.mp4';
+// import video20 from '../assets/videos/video19.mp4';
+// import video21 from '../assets/videos/video20.mp4';
+// import video22 from '../assets/videos/video21.mp4';
+// import video23 from '../assets/videos/video22.mp4';
+// import video24 from '../assets/videos/video23.mp4';
+// import video25 from '../assets/videos/video24.mp4';
+// import video26 from '../assets/videos/video25.mp4';
+// import video27 from '../assets/videos/video26.mp4';
+// import video28 from '../assets/videos/video27.mp4';
+// import video29 from '../assets/videos/video28.mp4';
+// import video30 from '../assets/videos/video29.mp4';
+// import video31 from '../assets/videos/video30.mp4';
+// import video32 from '../assets/videos/video31.mp4';
+// import video33 from '../assets/videos/video32.mp4';
+// import video34 from '../assets/videos/video33.mp4';
+// import video35 from '../assets/videos/video34.mp4';
+// import video36 from '../assets/videos/video35.mp4';
+// import video37 from '../assets/videos/video36.mp4';
+// import video38 from '../assets/videos/video37.mp4';
+// import video39 from '../assets/videos/video38.mp4';
+// import video40 from '../assets/videos/video39.mp4';
+// import video41 from '../assets/videos/video40.mp4';
+// import video42 from '../assets/videos/video41.mp4';
+// import video43 from '../assets/videos/video42.mp4';
+// import video44 from '../assets/videos/video43.mp4';
+// import video45 from '../assets/videos/video44.mp4';
+// import video46 from '../assets/videos/video45.mp4';
+// import video47 from '../assets/videos/video46.mp4';
+// import video48 from '../assets/videos/video48.mp4';
 import photo1 from '../assets/images/photo1.jpeg';
 import photo2 from '../assets/images/photo2.jpeg';
 import photo3 from '../assets/images/photo3.jpeg';
@@ -150,172 +150,172 @@ import photo96 from '../assets/images/photo96.jpeg';
 
 
 /* ── Inline Video Player (click-to-play, no autoplay) ── */
-const InlineVideoPlayer = ({ src, poster, title }) => {
-    const videoRef = useRef(null);
-    const [playing, setPlaying] = useState(false);
-    const [progress, setProgress] = useState(0);
-    const [duration, setDuration] = useState(0);
-    const [currentTime, setCurrentTime] = useState(0);
-    const [volume, setVolume] = useState(0.8);
-    const [muted, setMuted] = useState(false);
-    const [showControls, setShowControls] = useState(true);
-    const [isFullscreen, setIsFullscreen] = useState(false);
-    const containerRef = useRef(null);
-    const hideTimer = useRef(null);
+// const InlineVideoPlayer = ({ src, poster, title }) => {
+//     const videoRef = useRef(null);
+//     const [playing, setPlaying] = useState(false);
+//     const [progress, setProgress] = useState(0);
+//     const [duration, setDuration] = useState(0);
+//     const [currentTime, setCurrentTime] = useState(0);
+//     const [volume, setVolume] = useState(0.8);
+//     const [muted, setMuted] = useState(false);
+//     const [showControls, setShowControls] = useState(true);
+//     const [isFullscreen, setIsFullscreen] = useState(false);
+//     const containerRef = useRef(null);
+//     const hideTimer = useRef(null);
 
-    const fmt = useCallback((t) => {
-        const m = Math.floor(t / 60);
-        const s = Math.floor(t % 60);
-        return `${m}:${s < 10 ? '0' : ''}${s}`;
-    }, []);
+//     const fmt = useCallback((t) => {
+//         const m = Math.floor(t / 60);
+//         const s = Math.floor(t % 60);
+//         return `${m}:${s < 10 ? '0' : ''}${s}`;
+//     }, []);
 
-    const startHideTimer = useCallback(() => {
-        clearTimeout(hideTimer.current);
-        hideTimer.current = setTimeout(() => {
-            setShowControls(false);
-        }, 2500);
-    }, []);
+//     const startHideTimer = useCallback(() => {
+//         clearTimeout(hideTimer.current);
+//         hideTimer.current = setTimeout(() => {
+//             setShowControls(false);
+//         }, 2500);
+//     }, []);
 
-    const handleMouseMove = useCallback(() => {
-        setShowControls(true);
-        startHideTimer();
-    }, [startHideTimer]);
+//     const handleMouseMove = useCallback(() => {
+//         setShowControls(true);
+//         startHideTimer();
+//     }, [startHideTimer]);
 
-    const togglePlay = useCallback(() => {
-        if (!videoRef.current) return;
-        if (playing) {
-            videoRef.current.pause();
-        } else {
-            videoRef.current.play();
-        }
-    }, [playing]);
+//     const togglePlay = useCallback(() => {
+//         if (!videoRef.current) return;
+//         if (playing) {
+//             videoRef.current.pause();
+//         } else {
+//             videoRef.current.play();
+//         }
+//     }, [playing]);
 
-    const handleTimeUpdate = useCallback(() => {
-        if (!videoRef.current) return;
-        const c = videoRef.current.currentTime;
-        const d = videoRef.current.duration || 0;
-        setCurrentTime(c);
-        setProgress(d ? (c / d) * 100 : 0);
-    }, []);
+//     const handleTimeUpdate = useCallback(() => {
+//         if (!videoRef.current) return;
+//         const c = videoRef.current.currentTime;
+//         const d = videoRef.current.duration || 0;
+//         setCurrentTime(c);
+//         setProgress(d ? (c / d) * 100 : 0);
+//     }, []);
 
-    const handleSeek = useCallback((e) => {
-        if (!videoRef.current) return;
-        const bar = e.currentTarget;
-        const ratio = (e.clientX - bar.getBoundingClientRect().left) / bar.offsetWidth;
-        videoRef.current.currentTime = ratio * videoRef.current.duration;
-    }, []);
+//     const handleSeek = useCallback((e) => {
+//         if (!videoRef.current) return;
+//         const bar = e.currentTarget;
+//         const ratio = (e.clientX - bar.getBoundingClientRect().left) / bar.offsetWidth;
+//         videoRef.current.currentTime = ratio * videoRef.current.duration;
+//     }, []);
 
-    const handleVolumeChange = useCallback((e) => {
-        const v = parseFloat(e.target.value);
-        setVolume(v);
-        if (videoRef.current) videoRef.current.volume = v;
-        setMuted(v === 0);
-    }, []);
+//     const handleVolumeChange = useCallback((e) => {
+//         const v = parseFloat(e.target.value);
+//         setVolume(v);
+//         if (videoRef.current) videoRef.current.volume = v;
+//         setMuted(v === 0);
+//     }, []);
 
-    const toggleMute = useCallback(() => {
-        if (!videoRef.current) return;
-        const next = !muted;
-        setMuted(next);
-        videoRef.current.muted = next;
-    }, [muted]);
+//     const toggleMute = useCallback(() => {
+//         if (!videoRef.current) return;
+//         const next = !muted;
+//         setMuted(next);
+//         videoRef.current.muted = next;
+//     }, [muted]);
 
-    const toggleFullscreen = useCallback(() => {
-        if (!document.fullscreenElement) {
-            containerRef.current?.requestFullscreen();
-        } else {
-            document.exitFullscreen();
-        }
-    }, []);
+//     const toggleFullscreen = useCallback(() => {
+//         if (!document.fullscreenElement) {
+//             containerRef.current?.requestFullscreen();
+//         } else {
+//             document.exitFullscreen();
+//         }
+//     }, []);
 
-    useEffect(() => {
-        const handler = () => setIsFullscreen(!!document.fullscreenElement);
-        document.addEventListener('fullscreenchange', handler);
-        return () => document.removeEventListener('fullscreenchange', handler);
-    }, []);
+//     useEffect(() => {
+//         const handler = () => setIsFullscreen(!!document.fullscreenElement);
+//         document.addEventListener('fullscreenchange', handler);
+//         return () => document.removeEventListener('fullscreenchange', handler);
+//     }, []);
 
-    useEffect(() => {
-        if (playing) {
-            startHideTimer();
-        } else {
-            clearTimeout(hideTimer.current);
-            setShowControls(true);
-        }
-        return () => clearTimeout(hideTimer.current);
-    }, [playing, startHideTimer]);
+//     useEffect(() => {
+//         if (playing) {
+//             startHideTimer();
+//         } else {
+//             clearTimeout(hideTimer.current);
+//             setShowControls(true);
+//         }
+//         return () => clearTimeout(hideTimer.current);
+//     }, [playing, startHideTimer]);
 
-    return (
-        <div
-            ref={containerRef}
-            className={`ivp-wrap ${isFullscreen ? 'ivp-fullscreen' : ''}`}
-            onMouseMove={handleMouseMove}
-            onMouseEnter={() => setShowControls(true)}
-            onMouseLeave={() => playing && setShowControls(false)}
-        >
-            {/* Big play overlay before first play */}
-            {!playing && (
-                <button className="ivp-big-play" onClick={togglePlay} aria-label="Play video">
-                    <span className="ivp-play-icon"><FaPlay /></span>
-                    {title && <span className="ivp-play-label">{title}</span>}
-                </button>
-            )}
+//     return (
+//         <div
+//             ref={containerRef}
+//             className={`ivp-wrap ${isFullscreen ? 'ivp-fullscreen' : ''}`}
+//             onMouseMove={handleMouseMove}
+//             onMouseEnter={() => setShowControls(true)}
+//             onMouseLeave={() => playing && setShowControls(false)}
+//         >
+//             {/* Big play overlay before first play */}
+//             {!playing && (
+//                 <button className="ivp-big-play" onClick={togglePlay} aria-label="Play video">
+//                     <span className="ivp-play-icon"><FaPlay /></span>
+//                     {title && <span className="ivp-play-label">{title}</span>}
+//                 </button>
+//             )}
 
-            <video
-                ref={videoRef}
-                className="ivp-video"
-                src={src}
-                poster={poster}
-                onTimeUpdate={handleTimeUpdate}
-                onLoadedMetadata={() => setDuration(videoRef.current?.duration || 0)}
-                onPlay={() => setPlaying(true)}
-                onPause={() => setPlaying(false)}
-                onEnded={() => setPlaying(false)}
-                onClick={togglePlay}
-                playsInline
-            />
+//             <video
+//                 ref={videoRef}
+//                 className="ivp-video"
+//                 src={src}
+//                 poster={poster}
+//                 onTimeUpdate={handleTimeUpdate}
+//                 onLoadedMetadata={() => setDuration(videoRef.current?.duration || 0)}
+//                 onPlay={() => setPlaying(true)}
+//                 onPause={() => setPlaying(false)}
+//                 onEnded={() => setPlaying(false)}
+//                 onClick={togglePlay}
+//                 playsInline
+//             />
 
-            {/* Controls bar */}
-            <div className={`ivp-controls ${showControls || !playing ? 'ivp-visible' : ''}`}>
-                {/* Progress */}
-                <div className="ivp-progress" onClick={handleSeek}>
-                    <div className="ivp-progress-fill" style={{ width: `${progress}%` }} />
-                    <div className="ivp-progress-thumb" style={{ left: `${progress}%` }} />
-                </div>
+//             {/* Controls bar */}
+//             <div className={`ivp-controls ${showControls || !playing ? 'ivp-visible' : ''}`}>
+//                 {/* Progress */}
+//                 <div className="ivp-progress" onClick={handleSeek}>
+//                     <div className="ivp-progress-fill" style={{ width: `${progress}%` }} />
+//                     <div className="ivp-progress-thumb" style={{ left: `${progress}%` }} />
+//                 </div>
 
-                <div className="ivp-bar">
-                    <div className="ivp-left">
-                        <button className="ivp-btn" onClick={togglePlay} aria-label={playing ? 'Pause' : 'Play'}>
-                            {playing
-                                ? <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><rect x="6" y="4" width="4" height="16" /><rect x="14" y="4" width="4" height="16" /></svg>
-                                : <FaPlay size={13} />}
-                        </button>
+//                 <div className="ivp-bar">
+//                     <div className="ivp-left">
+//                         <button className="ivp-btn" onClick={togglePlay} aria-label={playing ? 'Pause' : 'Play'}>
+//                             {playing
+//                                 ? <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><rect x="6" y="4" width="4" height="16" /><rect x="14" y="4" width="4" height="16" /></svg>
+//                                 : <FaPlay size={13} />}
+//                         </button>
 
-                        <button className="ivp-btn" onClick={toggleMute} aria-label={muted ? 'Unmute' : 'Mute'}>
-                            {muted
-                                ? <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" /><line x1="19" y1="5" x2="5" y2="19" stroke="currentColor" strokeWidth="2" /></svg>
-                                : <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" /></svg>}
-                        </button>
+//                         <button className="ivp-btn" onClick={toggleMute} aria-label={muted ? 'Unmute' : 'Mute'}>
+//                             {muted
+//                                 ? <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" /><line x1="19" y1="5" x2="5" y2="19" stroke="currentColor" strokeWidth="2" /></svg>
+//                                 : <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" /></svg>}
+//                         </button>
 
-                        <input
-                            className="ivp-volume"
-                            type="range" min="0" max="1" step="0.02"
-                            value={muted ? 0 : volume}
-                            onChange={handleVolumeChange}
-                            aria-label="Volume"
-                        />
+//                         <input
+//                             className="ivp-volume"
+//                             type="range" min="0" max="1" step="0.02"
+//                             value={muted ? 0 : volume}
+//                             onChange={handleVolumeChange}
+//                             aria-label="Volume"
+//                         />
 
-                        <span className="ivp-time">{fmt(currentTime)} / {fmt(duration)}</span>
-                    </div>
+//                         <span className="ivp-time">{fmt(currentTime)} / {fmt(duration)}</span>
+//                     </div>
 
-                    <div className="ivp-right">
-                        <button className="ivp-btn" onClick={toggleFullscreen} aria-label="Fullscreen">
-                            <FaExpand size={13} />
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    );
-};
+//                     <div className="ivp-right">
+//                         <button className="ivp-btn" onClick={toggleFullscreen} aria-label="Fullscreen">
+//                             <FaExpand size={13} />
+//                         </button>
+//                     </div>
+//                 </div>
+//             </div>
+//         </div>
+//     );
+// };
 
 /* ── Main Gallery Component ── */
 const Gallery = () => {
@@ -422,57 +422,57 @@ const Gallery = () => {
         { type: 'image', src: photo96, alt: 'School Event 96', category: 'events' },
     ];
 
-    const videos = [
+    // const videos = [
 
-        { src: video3, title: 'School Video 1' },
-        { src: video4, title: 'School Video 2' },
-        { src: video5, title: 'School Video 3' },
-        { src: video6, title: 'School Video 4' },
-        { src: video7, title: 'School Video 5' },
-        { src: video8, title: 'School Video 6' },
-        { src: video9, title: 'School Video 7' },
-        { src: video10, title: 'School Video 8' },
-        { src: video11, title: 'School Video 9' },
-        { src: video12, title: 'School Video 10' },
-        { src: video13, title: 'School Video 11' },
-        { src: video14, title: 'School Video 12' },
-        { src: video15, title: 'School Video 13' },
-        { src: video16, title: 'School Video 14' },
-        { src: video17, title: 'School Video 15' },
-        { src: video16, title: 'School Video 14' },
-        { src: video17, title: 'School Video 15' },
-        { src: video18, title: 'School Video 16' },
-        { src: video19, title: 'School Video 17' },
-        { src: video20, title: 'School Video 18' },
-        { src: video21, title: 'School Video 19' },
-        { src: video22, title: 'School Video 20' },
-        { src: video23, title: 'School Video 21' },
-        { src: video24, title: 'School Video 22' },
-        { src: video25, title: 'School Video 23' },
-        { src: video26, title: 'School Video 24' },
-        { src: video27, title: 'School Video 25' },
-        { src: video28, title: 'School Video 26' },
-        { src: video29, title: 'School Video 27' },
-        { src: video30, title: 'School Video 28' },
-        { src: video31, title: 'School Video 29' },
-        { src: video32, title: 'School Video 30' },
-        { src: video33, title: 'School Video 31' },
-        { src: video34, title: 'School Video 32' },
-        { src: video35, title: 'School Video 33' },
-        { src: video36, title: 'School Video 34' },
-        { src: video37, title: 'School Video 35' },
-        { src: video38, title: 'School Video 36' },
-        { src: video39, title: 'School Video 37' },
-        { src: video40, title: 'School Video 38' },
-        { src: video41, title: 'School Video 39' },
-        { src: video42, title: 'School Video 40' },
-        { src: video43, title: 'School Video 41' },
-        { src: video44, title: 'School Video 42' },
-        { src: video45, title: 'School Video 43' },
-        { src: video46, title: 'School Video 44' },
-        { src: video47, title: 'School Video 45' },
-        { src: video48, title: 'School Video 46' },
-    ];
+    //     { src: video3, title: 'School Video 1' },
+    //     { src: video4, title: 'School Video 2' },
+    //     { src: video5, title: 'School Video 3' },
+    //     { src: video6, title: 'School Video 4' },
+    //     { src: video7, title: 'School Video 5' },
+    //     { src: video8, title: 'School Video 6' },
+    //     { src: video9, title: 'School Video 7' },
+    //     { src: video10, title: 'School Video 8' },
+    //     { src: video11, title: 'School Video 9' },
+    //     { src: video12, title: 'School Video 10' },
+    //     { src: video13, title: 'School Video 11' },
+    //     { src: video14, title: 'School Video 12' },
+    //     { src: video15, title: 'School Video 13' },
+    //     { src: video16, title: 'School Video 14' },
+    //     { src: video17, title: 'School Video 15' },
+    //     { src: video16, title: 'School Video 14' },
+    //     { src: video17, title: 'School Video 15' },
+    //     { src: video18, title: 'School Video 16' },
+    //     { src: video19, title: 'School Video 17' },
+    //     { src: video20, title: 'School Video 18' },
+    //     { src: video21, title: 'School Video 19' },
+    //     { src: video22, title: 'School Video 20' },
+    //     { src: video23, title: 'School Video 21' },
+    //     { src: video24, title: 'School Video 22' },
+    //     { src: video25, title: 'School Video 23' },
+    //     { src: video26, title: 'School Video 24' },
+    //     { src: video27, title: 'School Video 25' },
+    //     { src: video28, title: 'School Video 26' },
+    //     { src: video29, title: 'School Video 27' },
+    //     { src: video30, title: 'School Video 28' },
+    //     { src: video31, title: 'School Video 29' },
+    //     { src: video32, title: 'School Video 30' },
+    //     { src: video33, title: 'School Video 31' },
+    //     { src: video34, title: 'School Video 32' },
+    //     { src: video35, title: 'School Video 33' },
+    //     { src: video36, title: 'School Video 34' },
+    //     { src: video37, title: 'School Video 35' },
+    //     { src: video38, title: 'School Video 36' },
+    //     { src: video39, title: 'School Video 37' },
+    //     { src: video40, title: 'School Video 38' },
+    //     { src: video41, title: 'School Video 39' },
+    //     { src: video42, title: 'School Video 40' },
+    //     { src: video43, title: 'School Video 41' },
+    //     { src: video44, title: 'School Video 42' },
+    //     { src: video45, title: 'School Video 43' },
+    //     { src: video46, title: 'School Video 44' },
+    //     { src: video47, title: 'School Video 45' },
+    //     { src: video48, title: 'School Video 46' },
+    // ];
 
     const slides = [
         { image: photo3, eyebrow: 'Happy Children\'s Day', title: 'Children\'s Day Celebration', sub: 'Beaming with joy and excitement' },
@@ -575,7 +575,7 @@ const Gallery = () => {
             </section>
 
             {/* ── Videos Section ── */}
-            <section className="g-videos-section">
+            {/* <section className="g-videos-section">
                 <div className="g-container">
                     <div className="g-section-header">
                         <span className="g-eyebrow-dark">Captured on film</span>
@@ -591,7 +591,7 @@ const Gallery = () => {
                         ))}
                     </div>
                 </div>
-            </section>
+            </section> */}
 
             {/* ── Photo Gallery ── */}
             <section className="g-photos-section">
