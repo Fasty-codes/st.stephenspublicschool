@@ -6,8 +6,6 @@ import { FaArrowRight, FaArrowLeft, FaPlay, FaTimes, FaExpand } from 'react-icon
 import Footer from '../components/Footer/Footer';
 import Header from '../components/Header/Header';
 
-import video1 from '../assets/videos/video.mp4';
-import video2 from '../assets/videos/video13.mp4';
 import video3 from '../assets/videos/video1.mp4';
 import video4 from '../assets/videos/video2.mp4';
 import video5 from '../assets/videos/video3.mp4';
